@@ -79,6 +79,10 @@ Every retrospective produces **Action** items — *an action to improve the proc
 
 **Carrying is not a resting state.** An Action untouched across two consecutive sprints is a signal, not a backlog item: in the third, close it as *overtaken by events* or codify it into the process — deliberately, with the reason recorded. An Action that rolls indefinitely is a decision nobody is making.
 
+### Self-retrospectives are read at the retro
+
+Every agent lane ends its report with a **Self-retrospective** (what it assumed, what it could not verify, where it departed from its brief, what it would brief differently), copied onto its item as `## Self-retrospective (<date>, <lane>)` with the label `self-retro` (agile-swarm, *Agent discipline*). The estate retro has a slice for them: list every `self-retro` note dated in the window with the backlog tooling's label query, and decide on each, nothing to do, an Action, or an item labelled `self-retro`. A window with agent lanes and no note is itself a finding.
+
 ## Daily retro / standup (rolling cadence)
 The daily notes live at `<ceremony-home>/YYYY-MM-DD-{retro,standup}.md` — ceremony records are instance-side, kept out of the backlog mirror so the mirror's diff history stays pure backlog-state. They are a **rolling log** — each retro covers *"since the last retro through now"*, not a fixed calendar window, so it never overlaps or leaves a gap. Don't rediscover this each day:
 - **Name** the file `<ceremony-home>/YYYY-MM-DD-{retro,standup}.md` by the **date it's written**. A retro written today about yesterday's work is dated *today*; if the day's earlier note was only a morning snapshot, the next note picks up where it stopped (state the explicit window in the header, e.g. "since the 06-20 ~07:30Z retro through ~01:26 local 06-21") rather than editing the old one — daily notes are **never deleted/clobbered**.
