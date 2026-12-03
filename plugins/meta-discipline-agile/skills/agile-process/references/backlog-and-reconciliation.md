@@ -75,4 +75,4 @@ Once you're on `per-item`, there's nothing to reconcile the mirror *against* —
 - **A derived-export step** (`<tooling> export [--space <space>]` or equivalent) — regenerates whatever dashboards read. Run it after a batch of mutations; treat the export as disposable, re-run rather than hand-patch it.
 
 ## Labels (free-form, advisory)
-Labels are informal tags on an item (`labels: […]`) — the project/space key is conventionally present, plus topical/role tags. With no external label source to diff against, treat labels as documentation, not a field a schema gate or any tool enforces.
+Labels are informal tags on an item (`labels: […]`) — the project/space key is conventionally present, plus topical/role tags. With no external label source to diff against, treat labels as documentation, not a field a schema gate or any tool enforces. One label is queried, so spell it exactly: `self-retro` marks an item carrying a lane's self-retrospective, and the sprint-close retro lists its window's notes by it (*Close a sprint*).

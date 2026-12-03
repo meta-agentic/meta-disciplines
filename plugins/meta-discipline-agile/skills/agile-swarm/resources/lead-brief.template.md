@@ -41,7 +41,7 @@ ENGINE PLUGIN (include only when `engines-enabled: true` and the PO opted this l
 - Review: a read-only run of a *different* worker, or a separate `reviewer-<N>`. Never the engine that implemented the change, and never you: you commit, so you are an author.
 - Record the worker run id(s) and your own token spend for the ledger. On a worker quota error, fall back to the next worker and note the hand-over.
 
-SELF-RETROSPECTIVE (docs/GUARDRAILS.md §Agent discipline): your final report to lead ends with a section **Self-retrospective**: what you assumed, what you could not verify, where you departed from this brief, and what you would brief differently. Name things; "nothing" is an answer only when it is true. Lead copies it onto the item as `## Self-retrospective (<date>, <lead-name>)` with the label `self-retro`.
+SELF-RETROSPECTIVE (docs/GUARDRAILS.md §Agent discipline): your final report to lead ends with a section **Self-retrospective**: what you assumed, what you could not verify, where you departed from this brief, and what you would brief differently. Name things; "nothing" is an answer only when it is true. Whoever holds tracker writes (see TRACKER WRITES: the orchestrator, or you when that line names a command) copies it onto the item as `## Self-retrospective (<date>, <lead-name>)` with the label `self-retro`, and files any finding that needs work as its own `self-retro` item. A report without the section is a gap and will be sent back for it.
 
 COMMS: `SendMessage` progress + PR links and their stated heads to "lead" after each PR; coordinate with peers by name only if genuinely needed. **NO-PROGRESS RULE: if you make no verifiable progress for 10 minutes, STOP and report to lead — never retry silently.**
 
