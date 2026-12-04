@@ -10,7 +10,7 @@ Skills activate on mount, as in the sibling discipline packs, with **one excepti
 
 | Skill | Discipline | Switch (default) | Checkable output |
 |-------|------------|------------------|------------------|
-| [design-review](design-review/SKILL.md) | Structure judged against the change pattern the system actually has; coupling/cohesion, SOLID and GRASP as diagnostics, indirection priced, the simpler alternative always stated | — (active) | design-review ledger (change pattern + finding · diagnostic · endangered change · verdict · simpler alternative) |
+| [design-review](design-review/SKILL.md) | Structure judged against the change pattern the system actually has; coupling/cohesion, SOLID and GRASP as diagnostics, indirection priced, the simpler alternative always stated; the numbers a design rests on checked for unit, uncertainty and basis | — (active) | design-review ledger (change pattern + finding · diagnostic · endangered change · verdict · simpler alternative) |
 | [architecture-tradeoffs](architecture-tradeoffs/SKILL.md) | Choosing between architectures: quality attributes as scenarios with response measures, sensitivity and tradeoff points, risks vs non-risks, cost scored separately from reversibility | — (active) | trade-study ledger (an option winning every scenario is the failing reading) |
 | [test-strategy](test-strategy/SKILL.md) | Which tests should exist at all: enumerate failures and their cost, buy evidence at the cheapest level that can see each one, name the oracle, state the blind spot | — (active) | test-strategy ledger + ESCAPES line assigning every production defect to a level |
 | [resilience-review](resilience-review/SKILL.md) | What the system does when a dependency is slow, down or wrong: a declared degradation contract per dependency, decreasing timeout budgets, bounded queues and pools, retry only where idempotency is evidenced, blast radius mapped, contracts exercised by injected failure | — (active) | failure-mode ledger + INTEGRITY line (an unexercised contract is a hypothesis, not resilience) |
@@ -28,4 +28,5 @@ The pack owns **design-altitude judgment** and **generation reliability**. Where
 - `code-review` judges the code written; `design-review` judges the shape proposed. Line and naming defects go to the former.
 - `tdd` / `diagnosing-bugs` are theirs. This pack cites them.
 - `domain-modeling` is theirs; `design-review` consumes the model and reviews the structure around it.
+- `measurement-uncertainty` and `numerical-verification` (math pack) and `simulation-credibility` (physics pack) own how an uncertainty is evaluated; `design-review` and `test-strategy` check that a number a decision or an assertion rests on carries one.
 - Sprint process, ceremonies, and delivery cadence are the agile pack's.

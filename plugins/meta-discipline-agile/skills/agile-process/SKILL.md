@@ -33,7 +33,7 @@ An instance may override any single convention without switching profiles — se
 | File | Covers |
 |------|--------|
 | `references/backlog-and-reconciliation.md` | Source of truth, system entry points, the per-item shape + tiers, status vocabulary (incl. `NO GO`), labels policy, `<tooling>` reference. |
-| `references/ceremonies.md` | DoR/DoD, new story, implement a story, **sprint-on-transition**, **one-story-one-branch**, **draft-PR**, status transitions, open/close sprint, **daily retro/standup rolling cadence**, commit rule. |
+| `references/ceremonies.md` | DoR/DoD (with the **accuracy requirement** and **result record** for decision-bearing numbers, as far as `config.uncertainty` asks), new story, implement a story, **sprint-on-transition**, **one-story-one-branch**, **draft-PR**, status transitions, open/close sprint, **daily retro/standup rolling cadence**, commit rule. |
 | `references/new-service.md` | Design swarm (perspectives → consensus → ADR+spike+trace) and the 5-epic microservice skeleton + mandatory tenancy-adoption story. |
 | `references/scripts-and-hooks.md` | Catalog of `<tooling>` + the per-item schema gate, remaining Bash/PreToolUse hooks (what each enforces + bypass), and what a monolith→per-item migration retires. |
 | `references/agentic-operating-model.md` | Claude Code in the loop: which agents/skills for refinement, architecture, implementation, DoD, review stewardship, long-running & local-bounded sessions, staying current with `main`. |
@@ -47,6 +47,7 @@ Mirrored always-on in the instance's CLAUDE.md — these are what the harness *r
 - **The declared `config.tooling` is the only backlog write from a code PR.** A hand-edited mirror file is a rejection *even when the resulting state is correct* — an unwritten-through change is unreconcilable later.
 - **Sprint-on-transition.** Every status move stamps the current sprint (the `sprint` field, `customfield_10020` under `tracker: jira`). An unstamped move is not a transition.
 - **One story → one branch.** Never bundle a second story, or an incidental fix found mid-flight — file it and branch it separately.
+- **An accuracy requirement, once it applies, is met and shown.** Whether stories must state one is the project's choice, `config.uncertainty`: `none`, `declared` (the default: only where a story states one) or `required` (every decision-bearing number), overridable per space (`references/ceremonies.md`, *A decision-bearing number carries its uncertainty*). Where a requirement applies, DONE needs the result record and the numerical evidence in the delivery note, compared with the bound; a bare value there is a rejection.
 - **A public surface never carries a key.** Issue text, PR title and body, commits, branch names, comments: an item key, sprint id or decision-record id in any of them is a rejection, and history makes the leak permanent. The join lives in the item's `external:` field (`references/issue-intake.md`).
 - **Pre-push gate green before every push** (`mvn verify` or the estate's equivalent); a red root build never reaches the remote.
 - **Draft only while a review agent is reviewing** — so it isn't merged mid-review; with the PO as sole reviewer and no agent running, open it ready.

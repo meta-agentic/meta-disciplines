@@ -8,6 +8,23 @@ The step-by-step playbooks. Mandatory **invariants** (the must/never rules) are 
 - **DoR** — clear acceptance criteria, value understood, dependencies identified, effort estimated **per [story-estimation](../../story-estimation/SKILL.md) — both axis placements recorded, not a bare number**, no open blockers.
 - **DoD** — all ACs met; code reviewed + merged; tests pass; build/deploy pipelines green; docs updated; no known defects; **the backlog item updated** (`<tooling> transition <key> DONE`).
 
+### A decision-bearing number carries its uncertainty
+
+A number is **decision-bearing** when someone will compare it with a requirement, a threshold or another number and act on the outcome: a predicted position, a margin, a capacity, a measured rate. Whether a story must say how far such a number can be trusted is **the project's choice**, set by `config.uncertainty` and overridden per space by `config.uncertainty-spaces`:
+
+| Setting | DoR | DoD |
+|---|---|---|
+| `none` | nothing added | nothing added |
+| `declared` (default) | nothing demanded; a story *may* state an accuracy requirement in its acceptance criteria | a stated requirement is checked, and only that |
+| `required` | every story whose output is a decision-bearing number states its accuracy requirement | checked for every such number |
+
+Where the lines apply:
+
+- **The accuracy requirement** (DoR) is a bound on the uncertainty with its unit and coverage, such as "position: expanded uncertainty U ≤ 50 m at k = 2", or the standard uncertainty "u ≤ 25 m"; say which. It is an acceptance criterion like any other and is sized with the rest ([story-estimation](../../story-estimation/SKILL.md)): a tighter bound is a bigger story, and usually more intension. Under `required`, a story that cannot state its bound is not ready, and finding the bound is a spike.
+- **The result record** (DoD): the delivery note carries, for each number the requirement covers, the value, unit, uncertainty terms, coverage factor, expanded uncertainty, method, and seed or commit, as the math pack's `measurement-uncertainty` defines it. A computed number also shows the evidence for `u_num`: a convergence table, or the Monte Carlo error with its sample size and seed (the math pack's `numerical-verification`). The note compares the achieved uncertainty with the bound. Without the math pack mounted, the record reduces to value, unit, standard uncertainty with its basis, coverage factor and method.
+
+A story with no decision-bearing number adds nothing under any setting, and no setting turns an ordinary figure (a count, a duration in a report, a version) into one.
+
 ## New story
 The `id` comes from the space's `idPolicy` (see `backlog-and-reconciliation.md`), and *when* you know it differs by tracker:
 

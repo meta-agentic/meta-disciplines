@@ -22,4 +22,4 @@ The methodology itself is a parameter, not an opinion: `profile: scrum | kanban`
 
 ## Dependency
 
-None. This pack's skills stand alone; `story-estimation` is cited by the other two rather than duplicated, and all three are listed in `pack.yaml`'s `provides:` as the public surface other packs may depend on.
+None. The DoR and DoD lines for decision-bearing numbers apply only as far as the project's `uncertainty` setting asks (`none` switches them off), and name the math pack's `measurement-uncertainty` and `numerical-verification` as the definition of the result record, and apply without them. This pack's skills stand alone; `story-estimation` is cited by the other two rather than duplicated, and all three are listed in `pack.yaml`'s `provides:` as the public surface other packs may depend on.

@@ -24,6 +24,15 @@ packs:
 #       ceremony-home: memory/wiki
 #       spaces: [sample]
 
+# Uncertainty on decision-bearing numbers at DoR/DoD: none | declared (default) | required,
+# optionally overridden per space. A project that does not estimate uncertainty sets none.
+#
+# packs:
+#   meta-discipline-agile:
+#     config:
+#       uncertainty: declared
+#       uncertainty-spaces: { flight: required, website: none }
+
 # Optional engine plugin for agile-swarm (off unless engines-enabled is true).
 # The lead engine owns every lane; workers only do review / low-intension
 # implementation inside the lane's worktree, via a multiplexer such as meta-cli.

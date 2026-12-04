@@ -49,6 +49,12 @@ config:
   estimation-repoint-threshold:
     default: 1.0
     doc: "Per-axis range above which a repoint is called. The axis span is 2.0, so the default of 1.0 is half the span."
+  uncertainty:
+    default: declared
+    one_of: none | declared | required
+    doc: "How far the DoR and DoD lines for decision-bearing numbers apply (agile-process references/ceremonies.md, 'A decision-bearing number carries its uncertainty'). `none`: the project does not estimate uncertainty and no ceremony asks it to. `declared` (the default): only where a story's acceptance criteria state an accuracy requirement; DoR does not demand one, and DoD checks the one stated. `required`: every story whose output is a decision-bearing number states its accuracy requirement at DoR, and DoD checks it. A project whose measured or simulated quantities drive safety, money or contracts is the case for `required`."
+  uncertainty-spaces:
+    doc: "Optional. Map of backlog space to none | declared | required, overriding `uncertainty` for that space, e.g. `{flight: required, website: none}`. A space not listed takes `uncertainty`."
   lane-guard:
     doc: "Optional. The instance's lane runtime guard: a script lanes source to run builds in the foreground with a hard timeout, a free-disk floor that kills the build's whole process tree, and a mode where the container socket cannot be reached. Lead briefs name it, and every lane build goes through it. When unset, agile-swarm's lane-runtime rules still apply, and the lead enforces them by hand. See agile-swarm docs/GUARDRAILS.md, 'Lane runtime'."
   cost-command:
