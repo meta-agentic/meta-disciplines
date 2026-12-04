@@ -68,7 +68,7 @@ Four things must hold, or the repoint destroys more than it fixes:
 
 ### The pass — one item, in order
 
-1. **Place it on both axes before naming a number**, and write the placement into the item: *"high extension (4 repos), low intension (known pattern)"*. An estimate whose axis placement isn't recorded is not auditable and cannot be re-derived later.
+1. **Place it on both axes before naming a number**, and write the placement into the item: *"high extension (4 repos), low intension (known pattern)"*. An estimate whose axis placement isn't recorded is not auditable and cannot be re-derived later. An **accuracy requirement** on a number the story delivers ("U ≤ X at k = 2", stated at DoR where the project's `uncertainty` setting or the story itself asks for one; see [agile-process](../agile-process/SKILL.md)) is sized like any other acceptance criterion: a bound the known method already meets changes nothing, and one that needs a new method, a finer model or a validation campaign is intension.
 2. **Read the band off the quadrant**, then sanity-check against the nearest local anchor (see *Calibrate*).
 3. **Apply the prescription.** High extension → split. High intension → spike. Both → split the intension out and do not commit the whole.
 4. **Record the number** in the tracker's points field, mirrored into the backlog item.
