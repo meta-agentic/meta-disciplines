@@ -7,6 +7,7 @@
 | `order-of-magnitude-estimation` | first-party, authored for this pack | MIT |
 | `model-building-and-approximation` | first-party, authored for this pack | MIT |
 | `experimental-method-and-error-analysis` | first-party, authored for this pack | MIT |
+| `simulation-credibility` | first-party, authored for this pack; original prose over the published verification-and-validation standards, named in the skill as references: ASME V&V 10-2019 (*Standard for Verification and Validation in Computational Solid Mechanics*), ASME V&V 20-2009 (*Standard for Verification and Validation in Computational Fluid Dynamics and Heat Transfer*) and NASA Standard 7009A (*Standard for Models and Simulations*, 2016) — no text, table or figure reproduced | MIT |
 | `classical-mechanics` | first-party, authored for this pack | MIT |
 | `electromagnetism` | first-party, authored for this pack | MIT |
 | `waves-and-oscillations` | first-party, authored for this pack | MIT |
@@ -23,13 +24,14 @@ All content is original and **public-safe by construction** — no instance data
 
 ## Selection of coverage
 
-The *breadth* of branches covered was chosen by anchoring on two authoritative reference taxonomies, each used purely as a **map of which areas of physics to cover**:
+The *breadth* of branches covered was chosen by anchoring on authoritative references, each used purely as a **map of what to cover**:
 
-- The **method spine + branch skills** (11) are anchored on the **MIT OpenCourseWare Course 8 (Physics)** curriculum (classical mechanics, electromagnetism, waves & vibrations, quantum mechanics, statistical mechanics & thermodynamics, relativity, and their graduate extensions).
+- The first five **method-spine** skills and the six **branch** skills (11) are anchored on the **MIT OpenCourseWare Course 8 (Physics)** curriculum (classical mechanics, electromagnetism, waves & vibrations, quantum mechanics, statistical mechanics & thermodynamics, relativity, and their graduate extensions).
+- **`simulation-credibility`**, the sixth method-spine skill, is anchored on the verification-and-validation standards of ASME (V&V 10-2019, V&V 20-2009) and NASA (Standard 7009A, 2016), named as *references* for the comparison-error method and the credibility factors.
 - The **advanced / high-energy tier** (5: quantum field theory, particle physics & the Standard Model, relativistic kinematics & collisions, accelerator physics, cosmology & astroparticle physics) is anchored on the **PDG *Review of Particle Physics*** (its review structure as the field taxonomy) and the **CERN Yellow Reports / CERN Accelerator School**. These are named in the relevant skills as authoritative *references* (e.g. checking a branching ratio against the current PDG world-average) — legitimate citation of a reference work, not vendored content.
 
-No OCW/PDG/CERN course text, lecture notes, figures, data tables, problem sets, or any third-party-specific material is copied, quoted, or vendored; no specific measured data values are hardcoded as if quoting a table. Every skill is original prose over standard, textbook physics, and is deliberately unit-system- and CAS-agnostic (`config.units`, `config.cas`). The method-spine skills encode cross-cutting physical reasoning (symmetry, limits, estimation, modeling, error analysis) that the standard training canon treats as core method.
+No OCW/PDG/CERN course text, lecture notes, figures, data tables, problem sets, standard text, or any third-party-specific material is copied, quoted, or vendored; no specific measured data values are hardcoded as if quoting a table. Every skill is original prose over standard, textbook physics, and is deliberately unit-system- and CAS-agnostic (`config.units`, `config.cas`). The method-spine skills encode cross-cutting physical reasoning (symmetry, limits, estimation, modeling, error analysis) that the standard training canon treats as core method.
 
 ## Dependency
 
-This pack reuses the `meta-discipline-math` pack's `dimensional-analysis` skill (dimensional homogeneity, Buckingham π, uncertainty propagation) rather than redefining it, and—under the `pure` profile—its `mathematical-rigor`. See `pack.yaml` `depends:`.
+This pack reuses the `meta-discipline-math` pack's `dimensional-analysis` (dimensional homogeneity, Buckingham π, the first-order uncertainty check), `measurement-uncertainty` (uncertainty propagation, the budget and the result record) and `numerical-verification` (numerical uncertainty) rather than redefining them, and—under the `pure` profile—its `mathematical-rigor`. See `pack.yaml` `depends:`.

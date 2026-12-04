@@ -3,15 +3,18 @@
 # meta-discipline-physics` resolves instance .packs.yaml `config:` over these and validates enums.
 version: 1
 name: meta-discipline-physics
-description: "Physics discipline (16 skills): a method spine (symmetry & conservation, limiting cases, order-of-magnitude, model-building, experimental error), branch disciplines (classical mechanics, electromagnetism, waves & oscillations, quantum mechanics, statistical mechanics & thermodynamics, relativity), and an advanced high-energy tier (quantum field theory, particle physics & the Standard Model, relativistic kinematics & collisions, accelerator physics, cosmology & astroparticle) — each emitting a checkable ledger. Coverage anchored on MIT OCW Course 8, the PDG Review of Particle Physics, and the CERN Yellow Reports."
+description: "Physics discipline (17 skills): a method spine (symmetry & conservation, limiting cases, order-of-magnitude, model-building, experimental error, simulation credibility), branch disciplines (classical mechanics, electromagnetism, waves & oscillations, quantum mechanics, statistical mechanics & thermodynamics, relativity), and an advanced high-energy tier (quantum field theory, particle physics & the Standard Model, relativistic kinematics & collisions, accelerator physics, cosmology & astroparticle) — each emitting a checkable ledger. Coverage anchored on MIT OCW Course 8, the PDG Review of Particle Physics, and the CERN Yellow Reports."
 provenance: first-party
 license: MIT
 
-# Reuses the math pack's `dimensional-analysis` skill (units homogeneity, Buckingham π,
-# uncertainty propagation) rather than duplicating it. Declare the math pack alongside this
-# one in the instance's .packs.yaml; physics skills assume dimensional-analysis is available.
+# Reuses the math pack's `dimensional-analysis` (units homogeneity, Buckingham π, first-order
+# check), `measurement-uncertainty` (uncertainty propagation, budget and result record) and
+# `numerical-verification` (numerical uncertainty) rather than duplicating them. Declare the
+# math pack alongside this one in the instance's .packs.yaml; physics skills assume they are
+# available.
 depends:
-  - meta-discipline-math   # for skills/dimensional-analysis (and, under `pure`, mathematical-rigor)
+  - meta-discipline-math   # for dimensional-analysis, measurement-uncertainty, numerical-verification
+                           # (and, under `pure`, mathematical-rigor)
 
 config:
   profile:
@@ -32,7 +35,7 @@ config:
     doc: "Computer-algebra system used to verify symbolic results; none = hand-derivation only."
   sig_figs:
     default: 3
-    doc: "Default significant figures for numeric answers (integer)."
+    doc: "Display cap (integer) on the significant figures of a value that has no stated uncertainty. It is never the precision rule: where an uncertainty is stated, the uncertainty sets the digits (two significant digits for u, the value rounded to the same decimal place; see the math pack's measurement-uncertainty)."
 
 profiles:
   pure: profiles/pure.md

@@ -4,7 +4,7 @@ tags: [os, skills, pack, meta-discipline-physics]
 ---
 # meta-discipline-physics pack — skills
 
-Each skill is an *executable discipline*: a method + a standard of rigor + a checkable artifact. The first five are the **method spine** — the cross-cutting reasoning a physicist applies in every branch; the next six are **branch disciplines** that invoke the spine within an area of physics (coverage anchored on the MIT OCW Course 8 curriculum); the last five are the **advanced / high-energy tier** (coverage anchored on the PDG *Review of Particle Physics* and the CERN Yellow Reports / Accelerator School). The pack reuses the `meta-discipline-math` pack's `dimensional-analysis` (units, Buckingham π, uncertainty) rather than duplicating it.
+Each skill is an *executable discipline*: a method + a standard of rigor + a checkable artifact. The first six are the **method spine** — the cross-cutting reasoning a physicist applies in every branch; the next six are **branch disciplines** that invoke the spine within an area of physics (coverage anchored on the MIT OCW Course 8 curriculum); the last five are the **advanced / high-energy tier** (coverage anchored on the PDG *Review of Particle Physics* and the CERN Yellow Reports / Accelerator School). The pack reuses the `meta-discipline-math` pack's `dimensional-analysis` (units, Buckingham π), `measurement-uncertainty` (uncertainty propagation, budget and result record) and `numerical-verification` (numerical uncertainty) rather than duplicating them.
 
 | Skill | Discipline | Checkable output |
 |-------|------------|------------------|
@@ -13,6 +13,7 @@ Each skill is an *executable discipline*: a method + a standard of rigor + a che
 | [order-of-magnitude-estimation](order-of-magnitude-estimation/SKILL.md) | Scales, natural units, Fermi estimates | estimation ledger + scale table |
 | [model-building-and-approximation](model-building-and-approximation/SKILL.md) | Idealization & controlled approximation | assumptions & regime-of-validity ledger |
 | [experimental-method-and-error-analysis](experimental-method-and-error-analysis/SKILL.md) | Measurement, systematic vs statistical error, fits | measurement & error ledger |
+| [simulation-credibility](simulation-credibility/SKILL.md) | Verification vs validation, model-form error, validation domain | validation ledger ($E$, $u_{val}$, domain, credibility factors) |
 | [classical-mechanics](classical-mechanics/SKILL.md) | Newton → Lagrange → Hamilton | setup + conserved-quantity + limit ledger |
 | [electromagnetism](electromagnetism/SKILL.md) | Maxwell, boundary conditions, gauge | field-solution verification ledger |
 | [waves-and-oscillations](waves-and-oscillations/SKILL.md) | Oscillators, normal modes, dispersion | mode/dispersion verification ledger |
