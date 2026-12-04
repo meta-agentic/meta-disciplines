@@ -96,7 +96,7 @@ A coverage map of the mathematics in a typical engineering degree and a typical 
 | Probability theory & combinatorics | ● | ● | probability-and-statistics, discrete-mathematics | — |
 | Random variables & distributions | ● | ● | probability-and-statistics | — |
 | Descriptive & inferential statistics | ● | ● | probability-and-statistics, statistical-inference | — |
-| Error analysis & uncertainty propagation | ● | ● | physics/experimental-method-and-error-analysis, dimensional-analysis | JCGM 100 (GUM) |
+| Error analysis & uncertainty propagation | ● | ● | measurement-uncertainty, physics/experimental-method-and-error-analysis, dimensional-analysis *(first-order check)* | JCGM 100:2008 (GUM); JCGM 101:2008 (Monte Carlo); JCGM 102:2011 (multivariate) |
 | Regression & data analysis | ● | ○ | statistical-inference, multivariate-analysis | — |
 | Stochastic processes & Markov chains | ○ | ○ | probability-and-statistics *(partial)* | Grimmett & Stirzaker, *Probability and Random Processes* |
 | Bayesian methods | ○ | ○ | statistical-inference *(partial)* | Gelman et al., *Bayesian Data Analysis* |
@@ -139,13 +139,13 @@ A coverage map of the mathematics in a typical engineering degree and a typical 
 | Topic | Eng | Phys | Covered by | Fetch from |
 |-------|:---:|:----:|------------|------------|
 | Root finding & interpolation | ● | ● | calculus-and-analysis *(partial)* | NIST DLMF ch. 3; the library's own documentation |
-| Numerical integration/differentiation | ● | ● | calculus-and-analysis *(partial)* | NIST DLMF ch. 3 |
-| Numerical linear algebra | ● | ○ | linear-algebra | — |
-| Finite-difference methods | ● | ● | differential-equations *(partial)* | LeVeque, *Finite Difference Methods for Ordinary and Partial Differential Equations* |
+| Numerical integration/differentiation | ● | ● | calculus-and-analysis *(partial)*, numerical-verification *(error estimate, step choice)* | NIST DLMF ch. 3 |
+| Numerical linear algebra | ● | ○ | linear-algebra, numerical-verification *(residual vs error, round-off)* | Higham, *Accuracy and Stability of Numerical Algorithms* |
+| Finite-difference methods | ● | ● | differential-equations *(partial)*, numerical-verification *(order of accuracy, grid convergence)* | LeVeque, *Finite Difference Methods for Ordinary and Partial Differential Equations* |
 | Finite-element methods | ● | ○ | — | The solver's documentation; Strang & Fix, *An Analysis of the Finite Element Method* |
-| Numerical ODE/PDE solvers | ● | ● | differential-equations *(partial)* | The solver's documentation (tolerances, stiffness) |
-| Monte Carlo methods | ○ | ● | probability-and-statistics *(partial)* | — |
-| Scientific computing & simulation | ● | ● | physics/model-building-and-approximation *(partial)* | — |
+| Numerical ODE/PDE solvers | ● | ● | differential-equations *(partial)*, numerical-verification *(tolerances, convergence)* | The solver's documentation (tolerances, stiffness) |
+| Monte Carlo methods | ○ | ● | numerical-verification *(sampling error, effective sample size)*, measurement-uncertainty *(propagation of distributions)*, probability-and-statistics *(partial)* | JCGM 101:2008 for uncertainty propagation |
+| Scientific computing & simulation | ● | ● | numerical-verification, physics/simulation-credibility, physics/model-building-and-approximation *(partial)* | ASME V&V 20-2009; Oberkampf & Roy, *Verification and Validation in Scientific Computing* |
 
 ## 12. Optimization & operations research
 

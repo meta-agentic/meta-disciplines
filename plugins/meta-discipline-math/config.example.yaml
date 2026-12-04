@@ -5,4 +5,4 @@ packs:
       profile: applied      # pure | applied
       notation: latex       # latex | unicode | ascii
       cas: sympy            # sympy | sage | none
-      sig_figs: 3
+      sig_figs: 3           # display cap for values with no stated uncertainty

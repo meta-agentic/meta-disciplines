@@ -4,12 +4,12 @@ tags: [os, skills, pack, meta-discipline-math]
 ---
 # meta-discipline-math pack — skills
 
-Each skill is an *executable discipline*: a method + a standard of rigor + a checkable artifact. The first three are the rigor spine; the next nine are domain disciplines that invoke the spine (define/prove/cite, then sanity-check) within a branch of mathematics. After them: the empirical-statistics wing (designing, analyzing, and decomposing real studies), the validation discipline for data-driven claims, and the graph-drawing discipline for layout — each closing on its own ledger.
+Each skill is an *executable discipline*: a method + a standard of rigor + a checkable artifact. The first three are the rigor spine; the next nine are domain disciplines that invoke the spine (define/prove/cite, then sanity-check) within a branch of mathematics. After them: the empirical-statistics wing (designing, analyzing, and decomposing real studies), the validation discipline for data-driven claims, the graph-drawing discipline for layout, and the uncertainty-and-accuracy pair (how far a measured or computed number can be trusted) — each closing on its own ledger.
 
 | Skill | Discipline | Checkable output |
 |-------|------------|------------------|
 | [mathematical-rigor](mathematical-rigor/SKILL.md) | Proof & definitional discipline | a line-checkable proof + claims ledger |
-| [dimensional-analysis](dimensional-analysis/SKILL.md) | Quantitative rigor / sanity-checking | units-balanced derivation + uncertainty budget |
+| [dimensional-analysis](dimensional-analysis/SKILL.md) | Quantitative rigor / sanity-checking | units-balanced derivation + first-order uncertainty budget |
 | [hypercomplex-and-geometric-algebra](hypercomplex-and-geometric-algebra/SKILL.md) | Algebra selection & modeling | justified algebra choice + numeric verification |
 | [calculus-and-analysis](calculus-and-analysis/SKILL.md) | Real/multivariable analysis & convergence | convergence & limit-interchange ledger |
 | [linear-algebra](linear-algebra/SKILL.md) | Linear systems, factorizations, conditioning | invariant/residual + conditioning ledger |
@@ -25,6 +25,8 @@ Each skill is an *executable discipline*: a method + a standard of rigor + a che
 | [multivariate-analysis](multivariate-analysis/SKILL.md) | Honest low-rank / correlated structure | decomposition ledger (centering, rank, scaling, boundary scan) |
 | [scientific-validation](scientific-validation/SKILL.md) | Design-to-inference validation of scientific claims | validation ledger + typed claim graph |
 | [graph-drawing](graph-drawing/SKILL.md) | Graph layout: convention choice, pipelines, bounds, animation | layout ledger with measured drawing metrics |
+| [measurement-uncertainty](measurement-uncertainty/SKILL.md) | Uncertainty evaluation and propagation (JCGM 100/101/102); owns propagation for the pack | uncertainty budget + result record ($u_c$, $\nu_{\mathrm{eff}}$, $k$, $U$) |
+| [numerical-verification](numerical-verification/SKILL.md) | Numerical accuracy: order of accuracy, grid convergence, tolerances, floating point, Monte Carlo error | convergence table + numerical-error budget ($u_{num}$) |
 
 Config knobs in `pack.yaml`; profiles in `profiles/` (pure / applied). See `README.md`.
 

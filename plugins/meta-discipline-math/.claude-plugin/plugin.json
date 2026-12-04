@@ -1,7 +1,7 @@
 {
   "name": "meta-discipline-math",
-  "version": "1.0.6",
-  "description": "Advanced-mathematics discipline (17 skills): a rigor spine (proof rigor, quantitative sanity-checking, hypercomplex/geometric-algebra modeling), per-branch disciplines across calculus & analysis, linear algebra, probability & statistics, number theory, discrete math, differential equations, abstract algebra, complex analysis, and geometry & trigonometry, an empirical-statistics wing (experimental design, statistical inference, multivariate analysis), a scientific-validation discipline (design-to-inference review of data-driven claims, distilled into a typed claim graph), and a graph-drawing discipline (layout-convention choice, drawing pipelines, bounds, and mental-map-preserving animation) — each emitting a checkable ledger.",
+  "version": "1.1.0",
+  "description": "Advanced-mathematics discipline (19 skills): a rigor spine (proof rigor, quantitative sanity-checking, hypercomplex/geometric-algebra modeling), per-branch disciplines across calculus & analysis, linear algebra, probability & statistics, number theory, discrete math, differential equations, abstract algebra, complex analysis, and geometry & trigonometry, an empirical-statistics wing (experimental design, statistical inference, multivariate analysis), a scientific-validation discipline (design-to-inference review of data-driven claims, distilled into a typed claim graph), a graph-drawing discipline (layout-convention choice, drawing pipelines, bounds, and mental-map-preserving animation), and an uncertainty-and-accuracy discipline (measurement uncertainty after the JCGM guides, numerical verification of computed results) — each emitting a checkable ledger.",
   "author": {
     "name": "meta-agentic",
     "url": "https://meta-agentic.ai"
