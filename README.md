@@ -10,8 +10,8 @@ A discipline is not a pile of facts about a field. Each pack codifies how a comp
 |---|---|---|
 | [`meta-discipline-agents`](plugins/meta-discipline-agents) | 7 | Agent engineering: architecture, harness, prompting, evaluation, safety, skills, loop engineering |
 | [`meta-discipline-agile`](plugins/meta-discipline-agile) | 3 | Agile delivery: backlog-of-record process, multi-lane sprint execution, two-axis estimation |
-| [`meta-discipline-math`](plugins/meta-discipline-math) | 17 | Mathematics: a rigor spine, nine branch disciplines, empirical statistics, scientific validation, graph drawing |
-| [`meta-discipline-physics`](plugins/meta-discipline-physics) | 16 | Physics: a method spine (symmetry, limits, estimation, modelling, error analysis) and the core branches |
+| [`meta-discipline-math`](plugins/meta-discipline-math) | 19 | Mathematics: a rigor spine, nine branch disciplines, empirical statistics, scientific validation, graph drawing, measurement uncertainty and numerical verification |
+| [`meta-discipline-physics`](plugins/meta-discipline-physics) | 17 | Physics: a method spine (symmetry, limits, estimation, modelling, error analysis, simulation credibility) and the core branches |
 | [`meta-discipline-swe`](plugins/meta-discipline-swe) | 8 | Software engineering judgment: design review, trade-offs, test strategy, resilience, performance, decisions |
 | [`meta-os`](https://github.com/meta-agentic/meta-os-plugin) (preview) | 5 | The agentic operating layer: an instance of your own files, `raw → wiki → output` memory, and `/meta-os:init` to set one up. Hosted in its own repository and released there: the entry follows its `release` branch, so a meta-os release needs no change here. |
 
@@ -24,7 +24,7 @@ A discipline is not a pile of facts about a field. Each pack codifies how a comp
 /plugin install meta-discipline-math@meta-agentic
 ```
 
-Skills are then available as `/meta-discipline-math:multivariate-analysis`, and Claude loads them on its own when a task matches. Install only the packs you use: every installed pack adds its skill descriptions to each session (from about 700 tokens for `meta-discipline-agile` to about 3,500 for `meta-discipline-physics`).
+Skills are then available as `/meta-discipline-math:multivariate-analysis`, and Claude loads them on its own when a task matches. Install only the packs you use: every installed pack adds its skill descriptions to each session (from about 700 tokens for `meta-discipline-agile` to about 3,800 for `meta-discipline-physics`).
 
 **Claude app (web, desktop, Cowork)** — *Customize › Plugins › Add › Add marketplace*, enter `meta-agentic/meta-disciplines`, then add the packs you want. A plugin added there is also available in Claude Code signed in to the same account.
 
